@@ -1,0 +1,10 @@
+Metric,Value
+True negatives,35.0
+False positives,10.0
+False negatives,0.0
+True positives,210.0
+Sensitivity / defect detection rate,1.0
+Specificity / acceptable-part rate,0.7777777777777778
+False alarm rate,0.2222222222222222
+Defect escape rate,0.0
+Estimated inspection cost,150.0

@@ -1,0 +1,6 @@
+Class,GT boxes,Detected correctly,Detected as another class,Most common confusion,Missed (background),Box recall,False-positive boxes
+casting_with_burr,54,54,0,-,0,1.0,0
+crack,184,161,4,pit,19,0.875,18
+pit,29,29,0,-,0,1.0,1
+scratch,199,149,1,casting_with_burr,49,0.7487437185929648,77
+stain,4,3,1,crack,0,0.75,0

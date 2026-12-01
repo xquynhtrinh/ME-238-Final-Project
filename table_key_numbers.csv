@@ -1,0 +1,10 @@
+,Value
+"Test mAP50, all classes (baseline / augmented)",0.881 / 0.935
+"Test mAP50, surface flaws (baseline / augmented)",0.800 / 0.894
+"Test mAP50-95, surface flaws (baseline / augmented)",0.393 / 0.424
+Operating threshold (chosen on validation),0.04
+Part-level defect escape rate,0.000
+Part-level false alarm rate,0.222
+"Part-level cost, model vs reject-all ($)",150 vs 675
+Worst-case lighting flaw mAP50 (baseline / augmented),0.748 / 0.802
+"End-to-end latency, median, GPU (Tesla T4) (ms)",12.7
