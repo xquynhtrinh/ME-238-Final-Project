@@ -60,6 +60,12 @@ tables/                                      # result tables (CSV)
 | 10–11 | False-positive examples and missed surface flaws |
 | 12 | Robustness to simulated exposure and contrast changes |
 | 13 | Inference latency |
+| E1 | Example training images with labeled boxes |
+| E2 | Bounding-box size by class |
+| E3 | Flaws per defective part, image brightness and contrast |
+| E4 | Defect co-occurrence heatmap |
+
+EDA tables: `table_E1_box_geometry.csv` (box size and shape per class), `table_E2_split_summary.csv` (part-level summary per split) and `table_E3_cooccurrence.csv` (co-occurrence percentages). The EDA figures were exported from the notebook's display output, so they are lower resolution than the 300 dpi result figures.
 
 ## How to run
 

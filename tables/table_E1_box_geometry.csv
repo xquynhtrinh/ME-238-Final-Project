@@ -1,0 +1,8 @@
+Class,Boxes,Median_area_pct,Area_Q1_pct,Area_Q3_pct,Median_short_side_px,Median_aspect_ratio,Pct_boxes_under_1pct_area
+casting_with_burr,444,72.93,67.71,77.33,422.0,1.07,0.0
+crack,1214,0.63,0.4,0.96,34.0,1.31,77.51
+pit,281,0.39,0.29,0.54,30.0,1.15,100.0
+polished_casting,551,79.42,72.84,83.92,437.0,1.06,0.0
+scratch,2000,1.24,0.91,1.7,40.0,2.07,31.45
+stain,45,2.87,1.97,3.16,60.0,1.89,0.0
+unpolished_casting,1437,71.07,65.7,76.3,416.0,1.07,0.0

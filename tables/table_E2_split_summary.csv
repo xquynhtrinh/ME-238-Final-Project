@@ -1,0 +1,4 @@
+Split,Images,Defective (%),Flaw boxes per defective part (mean),Defective parts with >= 2 flaw types (%),Defective parts with no local flaw box (%),Mean intensity (mean),Mean intensity (std),RMS contrast (mean)
+train,1933,69.58,2.05,45.72,0.0,142.64,10.03,61.04
+valid,255,72.94,1.98,42.47,0.54,142.7,10.18,61.08
+test,255,82.35,1.98,52.86,0.0,140.66,9.44,60.28
